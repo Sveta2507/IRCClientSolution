@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IRCClient/IRCClient.csproj" />
+  <Project Path="IRCServer/IRCServer.csproj" />
+</Solution>
